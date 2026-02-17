@@ -1,7 +1,13 @@
 ## Best Practices Prompt Library for Research Administration
+
+<img src="https://github.com/UA-AI2S/GenAI-BestPractices/blob/main/images/BestPracticesPromptLibrary.png?raw=true" width=900> 
+
 ### Microsoft Copilot & Google Gemini Applications
 
 **Document Purpose:** This library provides ready-to-use prompts for common research administration tasks, organized by cognitive complexity using Bloom's Taxonomy. Staff can copy, customize, and deploy these prompts immediately without advanced prompt engineering knowledge.
+
+
+<img src="https://github.com/UA-AI2S/GenAI-BestPractices/blob/main/images/BestPracticesPromptLibrary2.png?raw=true" width=900>
 
 **How to Use This Library:**
 1. Identify your task and cognitive complexity level
@@ -11,9 +17,13 @@
 5. Review the output using the validation checklist provided
 6. Customize for future use based on results
 
+
+
 ---
 
 ### Underlying Prompt Framework: CRAFT Method
+
+<img src=
 
 This library uses the **CRAFT Framework** for maximum clarity and effectiveness:
 
