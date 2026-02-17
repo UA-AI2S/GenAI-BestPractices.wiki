@@ -1,5 +1,4 @@
-# BLOOM'S TAXONOMY LEVEL 5: EVALUATE
-## (Judgment, Assessment, and Decision-Making)
+<img src="https://github.com/UA-AI2S/GenAI-BestPractices/blob/main/images/Level5.png?raw=true" width=900>
 
 ### PROMPT 5A: Microsoft Copilot - Proposal Competitiveness Assessment
 
