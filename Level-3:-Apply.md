@@ -341,3 +341,8 @@ University of Arizona
 - [ ] Consider whether anyone should be CC'd (supervisors, department staff)
 
 ---
+
+**Created:** 02/17/2026. (C. Lizárraga) <br>
+**Last Updated:** 02/17/2026 (C. Lizárraga).  <br>
+
+**Feedback:** Please share your experiences using these prompts with _clizarraga @ arizona.edu_ to inform continuous improvement of this library.
