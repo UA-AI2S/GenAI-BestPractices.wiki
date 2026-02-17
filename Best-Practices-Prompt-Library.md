@@ -23,7 +23,7 @@
 
 ### Underlying Prompt Framework: CRAFT Method
 
-<img src=
+<img src="https://github.com/UA-AI2S/GenAI-BestPractices/blob/main/images/CRAFTFramework.png?raw=true" width=900>
 
 This library uses the **CRAFT Framework** for maximum clarity and effectiveness:
 
