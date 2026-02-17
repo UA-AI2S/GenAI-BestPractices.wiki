@@ -56,8 +56,9 @@ This library uses the **CRAFT Framework** for maximum clarity and effectiveness:
 
 ### END OF BEST PRACTICES PROMPT LIBRARY
 
-**Document Version:** 1.0  
-**Last Updated:** 02/17/2026  
+**Document Version:** 1.0 
+**Created: 02/16/2026. (C. Lizárraga) 
+**Last Updated:** 02/17/2026 (C. Lizárraga).  
 **Next Review:** Quarterly review recommended to incorporate new AI capabilities and evolving research administration needs  
 
 **Feedback:** Please share your experiences using these prompts with [contact information] to inform continuous improvement of this library.
