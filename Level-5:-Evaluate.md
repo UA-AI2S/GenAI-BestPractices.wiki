@@ -1284,3 +1284,8 @@ RECOMMENDED ALTERNATIVE APPROACH:
 - [ ] Document all evidence sources for credibility
 
 ---
+
+**Created:** 02/17/2026. (C. Lizárraga) <br>
+**Last Updated:** 02/17/2026 (C. Lizárraga).  <br>
+
+**Feedback:** Please share your experiences using these prompts with _clizarraga @ arizona.edu_ to inform continuous improvement of this library.
