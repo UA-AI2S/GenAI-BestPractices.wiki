@@ -27,20 +27,20 @@ This library uses the **CRAFT Framework** for maximum clarity and effectiveness:
 
 ---
 
-### BLOOM'S TAXONOMY LEVEL 1: REMEMBER
-#### ([Information Retrieval and Recognition](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-1:-Remember))
+* BLOOM'S TAXONOMY LEVEL 1: REMEMBER <br>
+ **([Information Retrieval and Recognition](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-1:-Remember))**
 
-### BLOOM'S TAXONOMY LEVEL 2: UNDERSTAND
-#### ([Comprehension and Interpretation](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-2:-Understand))
+* BLOOM'S TAXONOMY LEVEL 2: UNDERSTAND <br>
+**([Comprehension and Interpretation](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-2:-Understand))**
 
-### BLOOM'S TAXONOMY LEVEL 3: APPLY
-#### ([Implementation and Practical Use](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-3:-Apply)) 
+*  BLOOM'S TAXONOMY LEVEL 3: APPLY <br>
+**([Implementation and Practical Use](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-3:-Apply))**
 
-### BLOOM'S TAXONOMY LEVEL 4: ANALYZE
-#### ([Examination and Pattern Recognition](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-4:-Analyze))
+* BLOOM'S TAXONOMY LEVEL 4: ANALYZE <br>
+**([Examination and Pattern Recognition](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-4:-Analyze))**
 
-### BLOOM'S TAXONOMY LEVEL 5: EVALUATE
-#### ([Judgment, Assessment, and Decision-Making](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-5:-Evaluate))
+* BLOOM'S TAXONOMY LEVEL 5: EVALUATE <br>
+**([Judgment, Assessment, and Decision-Making](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-5:-Evaluate))**
 
 ***
 
