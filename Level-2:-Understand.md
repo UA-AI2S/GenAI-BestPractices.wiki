@@ -1,6 +1,5 @@
 
-# BLOOM'S TAXONOMY LEVEL 2: UNDERSTAND
-## (Comprehension and Interpretation)
+<img src="https://github.com/UA-AI2S/GenAI-BestPractices/blob/main/images/Level2.png?raw=true" width=900>
 
 ### PROMPT 2A: Microsoft Copilot - Contract Clause Interpretation
 
