@@ -158,3 +158,8 @@ aware of: [date based on training cutoff]
 - [ ] Document the regulation version and date accessed
 
 ---
+
+**Created:** 02/17/2026. (C. Lizárraga) <br>
+**Last Updated:** 02/17/2026 (C. Lizárraga).  <br>
+
+**Feedback:** Please share your experiences using these prompts with _clizarraga @ arizona.edu_ to inform continuous improvement of this library.
