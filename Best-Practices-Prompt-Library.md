@@ -1,5 +1,5 @@
-# Best Practices Prompt Library for Research Administration
-## Microsoft Copilot & Google Gemini Applications
+## Best Practices Prompt Library for Research Administration
+### Microsoft Copilot & Google Gemini Applications
 
 **Document Purpose:** This library provides ready-to-use prompts for common research administration tasks, organized by cognitive complexity using Bloom's Taxonomy. Staff can copy, customize, and deploy these prompts immediately without advanced prompt engineering knowledge.
 
@@ -27,20 +27,20 @@ This library uses the **CRAFT Framework** for maximum clarity and effectiveness:
 
 ---
 
-## BLOOM'S TAXONOMY LEVEL 1: REMEMBER
-### ([Information Retrieval and Recognition](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-1:-Remember))
+### BLOOM'S TAXONOMY LEVEL 1: REMEMBER
+#### ([Information Retrieval and Recognition](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-1:-Remember))
 
-## BLOOM'S TAXONOMY LEVEL 2: UNDERSTAND
-### ([Comprehension and Interpretation](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-2:-Understand))
+### BLOOM'S TAXONOMY LEVEL 2: UNDERSTAND
+#### ([Comprehension and Interpretation](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-2:-Understand))
 
-## BLOOM'S TAXONOMY LEVEL 3: APPLY
-### ([Implementation and Practical Use](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-3:-Apply)) 
+### BLOOM'S TAXONOMY LEVEL 3: APPLY
+#### ([Implementation and Practical Use](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-3:-Apply)) 
 
-## BLOOM'S TAXONOMY LEVEL 4: ANALYZE
-### ([Examination and Pattern Recognition](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-4:-Analyze))
+### BLOOM'S TAXONOMY LEVEL 4: ANALYZE
+#### ([Examination and Pattern Recognition](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-4:-Analyze))
 
-## BLOOM'S TAXONOMY LEVEL 5: EVALUATE
-### ([Judgment, Assessment, and Decision-Making](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-5:-Evaluate))
+### BLOOM'S TAXONOMY LEVEL 5: EVALUATE
+#### ([Judgment, Assessment, and Decision-Making](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-5:-Evaluate))
 
 ***
 
