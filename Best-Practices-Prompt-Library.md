@@ -57,7 +57,7 @@ This library uses the **CRAFT Framework** for maximum clarity and effectiveness:
 ### END OF BEST PRACTICES PROMPT LIBRARY
 
 **Document Version:** 1.0 <br>
-**Created: 02/16/2026. (C. Lizárraga) <br>
+**Created:** 02/16/2026. (C. Lizárraga) <br>
 **Last Updated:** 02/17/2026 (C. Lizárraga).  <br>
 
 **Feedback:** Please share your experiences using these prompts with _clizarraga @ arizona.edu_ to inform continuous improvement of this library.
