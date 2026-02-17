@@ -62,4 +62,4 @@ This library uses the **CRAFT Framework** for maximum clarity and effectiveness:
 
 **Feedback:** Please share your experiences using these prompts with _clizarraga @ arizona.edu_ to inform continuous improvement of this library.
 
-_**DISCLAIMER:** **Claude AI** Assisted Learning Materials._
+_**DISCLAIMER:** **Claude AI** Assisted development of Learning Materials._
