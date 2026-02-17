@@ -1,6 +1,5 @@
 
-# LEVEL 1: REMEMBER
-## (Information Retrieval and Recognition)
+<img src="https://github.com/UA-AI2S/GenAI-BestPractices/blob/main/images/Level1.png?raw=true" width=900>
 
 ### PROMPT 1A: Microsoft Copilot - Sponsor Guideline Retrieval
 
