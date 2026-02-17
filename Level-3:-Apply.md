@@ -1,6 +1,5 @@
 
-# BLOOM'S TAXONOMY LEVEL 3: APPLY
-## (Implementation and Practical Use)
+<img src="https://github.com/UA-AI2S/GenAI-BestPractices/blob/main/images/Level3.png?raw=true" width=900>
 
 ### PROMPT 3A: Microsoft Copilot - Budget Justification Generation
 
