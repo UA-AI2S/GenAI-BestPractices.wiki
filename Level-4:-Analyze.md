@@ -1,6 +1,5 @@
 
-# BLOOM'S TAXONOMY LEVEL 4: ANALYZE
-## (Examination and Pattern Recognition)
+<img src="https://github.com/UA-AI2S/GenAI-BestPractices/blob/main/images/Level4.png?raw=true" width=900>
 
 ### PROMPT 4A: Microsoft Copilot - Multi-Contract Risk Pattern Analysis
 
