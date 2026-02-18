@@ -45,7 +45,7 @@ This library uses the **CRAFT Framework** for maximum clarity and effectiveness:
 
 **4. [Examination and Pattern Recognition](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-4:-Analyze)**
 
-** 5. [Judgment, Assessment, and Decision-Making](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-5:-Evaluate)**
+**5. [Judgment, Assessment, and Decision-Making](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-5:-Evaluate)**
 
 ***
 
