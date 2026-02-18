@@ -36,6 +36,7 @@ This library uses the **CRAFT Framework** for maximum clarity and effectiveness:
 **Why CRAFT?** This framework is intuitive for non-technical users and produces consistently high-quality outputs across different AI platforms.
 
 ---
+### Tasks Complexity Level.
 
 **1. [Information Retrieval and Recognition](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-1:-Remember)**
 
