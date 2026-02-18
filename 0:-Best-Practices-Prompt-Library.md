@@ -37,8 +37,7 @@ This library uses the **CRAFT Framework** for maximum clarity and effectiveness:
 
 ---
 
-* BLOOM'S TAXONOMY LEVEL 1: REMEMBER <br>
- **([Information Retrieval and Recognition](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-1:-Remember))**
+**1 ([Information Retrieval and Recognition](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-1:-Remember))**
 
 * BLOOM'S TAXONOMY LEVEL 2: UNDERSTAND <br>
 **([Comprehension and Interpretation](https://github.com/UA-AI2S/GenAI-BestPractices/wiki/Level-2:-Understand))**
